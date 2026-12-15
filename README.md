@@ -16,4 +16,10 @@ disk space and 16 GB of RAM.
 
 **"Windows protected your PC"?** The installer isn't code-signed yet. Click **More info**, then **Run anyway**.
 
+## Support us
+
+EasyAnimations is free. If it helps you, you can [**buy us a coffee ☕**](https://buymeacoffee.com/castlecraftstudios).
+
+---
+
 This page holds only the installer. Everything runs locally: your videos never leave your computer.
